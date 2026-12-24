@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.4.5](https://github.com/tenequm/frisk/compare/v0.4.4...v0.4.5) - 2026-12-24
+
+### <!-- 2 -->🐛 Bug Fixes
+- **deps:** go 1.27.5 for five stdlib advisories ([#48](https://github.com/tenequm/frisk/pull/48)) ([70a7863](https://github.com/tenequm/frisk/commit/70a78636bbd7896136624b76781ad294abe3f822))
+  Builds with Go 1.27.5, closing five standard library advisories in
+  net/http and encoding/json (GO-2026-6859, 7038, 7049, 7051, 7052). No
+  action needed.
+
+### <!-- 6 -->🧹 Chores
+- **skills:** bump go-dev/rust-dev ([6aa0116](https://github.com/tenequm/frisk/commit/6aa0116cddaa6994a6091aa1d92f9253d967857c))
+- **skills:** sync go-dev 0.8.0 ([26b82a9](https://github.com/tenequm/frisk/commit/26b82a9bd443e7738260540a9b0dfba2ec3a8492))
+- **skills:** sync go-dev 0.12.0 ([31e7547](https://github.com/tenequm/frisk/commit/31e75479b472364e0143a72e18fd9696d47d0bfd))
+
+**Full Changelog**: https://github.com/tenequm/frisk/compare/v0.4.4...v0.4.5
+
 ## [0.4.4](https://github.com/tenequm/frisk/compare/v0.4.3...v0.4.4) - 2026-10-23
 
 ### <!-- 1 -->🎉 New Features
